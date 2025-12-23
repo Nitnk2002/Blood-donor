@@ -1,0 +1,224 @@
+/* Header fix */
+#header {
+  background-color: white;
+  display: flex;
+  align-items: center;   /* vertically center logo + text */
+  justify-content: center; /* center them horizontally */
+  padding: 15px 20px;
+  gap: 15px;             /* space between logo and text */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#header .logo {
+  height: 60px;   /* adjust logo size */
+  width: auto;
+}
+
+#header h1 {
+  font-size: 28px;
+  color: #c62828;
+  margin: 0;
+}
+
+/* Radio button inline fix */
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;   /* prevents breaking in small screens */
+  gap: 20px;         /* spacing between options */
+  align-items: center;
+}
+.heading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.heading-container .header-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit; /* keep text color same */
+}
+
+.heading-container .logo {
+  height: 50px;
+  margin-right: 12px;
+}
+
+.heading-container h1 {
+  font-size: 28px;
+  color: #c62828; /* Blood red */
+}
+/* General Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header */
+.heading-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.heading-container .header-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.heading-container .logo {
+  height: 50px;
+  margin-right: 10px;
+}
+
+.heading-container h1 {
+  color: #c62828;
+  font-size: 26px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #c62828;
+}
+
+/* Hero Section */
+/* Hero Buttons */
+.hero-buttons {
+  margin-top: 25px;
+}
+
+.hero-buttons .btn {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 12px 25px;
+  background: #c62828;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.hero-buttons .btn:hover {
+  background: #a51c1c;
+}
+
+/* Outline style for Login button */
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: #c62828;
+}
+
+.hero {
+  background: url('img/blood-donation-bg.jpg') no-repeat center center/cover;
+  padding: 80px 20px;
+  text-align: center;
+  color: white; /* default text white */
+}
+
+/* Override only h2 and p inside hero */
+.hero h2 {
+  color: #c62828;  /* Blood Red */
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #333;  /* Dark Gray */
+  font-size: 18px;
+}
+
+/* Info Section */
+.info {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.info h2 {
+  margin-bottom: 20px;
+  color: #c62828;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.step {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Why Donate Section */
+.why-donate {
+  text-align: center;   /* Center align heading + list */
+  padding: 50px 20px;
+  background: #fff3f3;
+  border-radius: 8px;
+  margin: 40px auto;
+  max-width: 800px;
+}
+
+.why-donate h2 {
+  color: #c62828;
+  margin-bottom: 20px;
+}
+
+.why-donate ul {
+  list-style: none; /* remove default bullets */
+  padding: 0;
+}
+
+.why-donate ul li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+/* Footer */
+footer {
+  background: #c62828;      /* Blood red */
+  color: white;             /* White text */
+  text-align: center;       /* Center align text */
+  padding: 15px 0;          /* Top & bottom padding */
+  margin-top: 40px;         /* Space above footer */
+}
+
+footer p {
+  margin: 0;                /* Remove default spacing */
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+.nav-divider {
+  border: none;
+  height: 2px;
+  background-color: #c62828; /* blood red */
+  margin: 0;                /* no extra spacing */
+}
+
+
+
+
